@@ -7302,9 +7302,10 @@
       "parent_qid": "Q6695817",
       "quickstatements_status": "DONE",
       "quickstatements_message": "",
-      "result": "created",
-      "wikidata_qid": "Q142254244",
-      "qid_status": "new"
+      "result": "merged-redirect",
+      "wikidata_qid": "Q10838175",
+      "qid_status": "existing",
+      "merge_note": "Q142254244 merged into pre-existing Q10838175 by Henrydat on 2026-11-24"
     },
     {
       "sequence": 456,

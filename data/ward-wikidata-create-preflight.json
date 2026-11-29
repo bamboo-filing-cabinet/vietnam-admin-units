@@ -7,20 +7,20 @@
     "wikidata_write_performed": false
   },
   "input_fingerprints": {
-    "data/ward-wikidata-create-current.json": "e99a33bd8baa029109d104ca08f67891e86be00557c94d6e0fa7a90f429ebeaf",
-    "mappings/wards-qid.csv": "2a545462683574ae4f76cf05d680294bc3e7be6890ecf6871ae0112e3781100a",
-    "data/ward-wikidata-review-decisions.json": "5f26e5713cda13fa68caf8db16bc10cfebec9f84da19796d58c68ede1c824ecb",
+    "data/ward-wikidata-create-current.json": "f3a345c4dfc04e57c42d2b788e069950f629efda4820efab011f6024287b2848",
+    "mappings/wards-qid.csv": "c5ecde21db24eadfa0eb24b7c2b938a2dde85e6d574f30cd3c708fec8bd1aae0",
+    "data/ward-wikidata-review-decisions.json": "496ef4f99ca1e2bd01e71e95be5237a12b96704e2742c4400a99b054cddaffd3",
     "data/ward-wikidata-create-preflight-decisions.json": "d21a3a585e5ffeef79b2c38d2451a315098139807775e31fceaf63884dedf5d9",
     "queries/ward-wikidata-create-preflight.rq": "d18c0f6b2806a3a94e73461bfafc35f415b429981d15b8ad7c487fbf1c36e2f2"
   },
   "sources": {
-    "retrieved_at": "2026-11-25T04:36:08Z",
+    "retrieved_at": "2026-11-29T04:38:01Z",
     "qlever": {
       "endpoint": "https://qlever.dev/api/wikidata",
       "query_path": "queries/ward-wikidata-create-preflight.rq",
       "query_sha256": "d18c0f6b2806a3a94e73461bfafc35f415b429981d15b8ad7c487fbf1c36e2f2",
       "query_meta": {
-        "query-time-ms": 100,
+        "query-time-ms": 31,
         "result-size-total": 0,
         "warnings": []
       }

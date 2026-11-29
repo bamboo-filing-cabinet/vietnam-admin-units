@@ -550,10 +550,10 @@ def test_saved_snapshot_cache_and_mapping_are_reproducible():
     audit = audit_mapping(history, artifact, rows, broad, review_decisions)
     assert audit["summary"]["status_counts"] == {
         "deferred-historical": 1188,
-        "manual": 4025,
-        "matched": 2500,
+        "manual": 4026,
+        "matched": 2499,
         "verified": 6831,
     }
-    assert audit["summary"]["review_decisions"] == 821
+    assert audit["summary"]["review_decisions"] == 822
     assert audit["summary"]["current_fold_collisions"] == 10
     assert audit["issues"] == []

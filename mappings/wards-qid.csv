@@ -596,7 +596,7 @@ w-04252-2025-07-01,04252,Phường Yên Bái,Phường,15,2025-07-01,,Q135228953
 w-04273-2025-07-01,04273,Phường Nam Cường,Phường,15,2025-07-01,,Q10797034,existing,manual,Q6961066|Q10797030|Q10797031|Q10797032|Q10797034|Q10797037|Q32286356,review 2026-09-02.01: current viwiki page and Yên Bái predecessor continuity select Q10797034
 w-04279-2025-07-01,04279,Phường Văn Phú,Phường,15,2025-07-01,,Q10833414,existing,matched,Q10833149|Q10833410|Q10833412|Q10833414|Q10834128,qlever-label+current-province+batched-wbgetentities
 w-04288-2025-07-01,04288,Phường Nghĩa Lộ,Phường,15,2025-07-01,,Q30923257,existing,matched,Q10798783|Q30923257,qlever-label+current-province+batched-wbgetentities
-w-04303-2025-07-01,04303,Xã Lục Yên,Xã,15,2025-07-01,,Q10838175,existing,matched,Q10838175|Q140480524,qlever-label+predecessor-district+batched-wbgetentities
+w-04303-2025-07-01,04303,Xã Lục Yên,Xã,15,2025-07-01,,Q140480524,existing,manual,Q10838175|Q140480524,review fix-q10838175-misassignment: Q10838175 is the pre-existing predecessor (Thị trấn Yên Thế); Q140480524 is the successor commune (Xã Lục Yên) created by Henrydat
 w-04309-2025-07-01,04309,Xã Lâm Thượng,Xã,15,2025-07-01,,Q10787498,existing,matched,Q10787498,qlever-label+current-province+batched-wbgetentities
 w-04336-2025-07-01,04336,Xã Tân Lĩnh,Xã,15,2025-07-01,,Q10830607,existing,matched,Q10830579|Q10830607|Q10831542,qlever-label+current-province+batched-wbgetentities
 w-04342-2025-07-01,04342,Xã Khánh Hòa,Xã,15,2025-07-01,,Q10779585,existing,matched,Q4581371|Q6403512|Q10779585|Q10779588|Q10779589|Q32277287,qlever-label+current-province+batched-wbgetentities
@@ -5518,7 +5518,7 @@ w-2130301-base,04285,Phường Trung Tâm,Phường,133,,2025-06-30,Q142254242,n
 w-2130303-base,04282,Phường Pú Trạng,Phường,133,,2025-06-30,Q10809839,existing,verified,Q10809839,predecessor unique-matching-viwiki-article+exact-tier+different-name-successor+batched-wbgetentities
 w-2130305-base,04288,Phường Tân An,Phường,133,,2025-06-30,Q10830339,existing,verified,Q10830339,predecessor exact-vietnamese-name+exact-tier+historical-parent-or-successor-context+batched-wbgetentities
 w-2130307-base,04291,Phường Cầu Thia,Phường,133,,2025-06-30,Q142254243,new,manual,,predecessor CREATE batch #296722
-w-2130501-base,04303,Thị trấn Yên Thế,Thị trấn,135,,2025-06-30,Q142254244,new,manual,,predecessor CREATE batch #296722
+w-2130501-base,04303,Thị trấn Yên Thế,Thị trấn,135,,2025-06-30,Q10838175,existing,manual,,predecessor CREATE batch #296722
 w-2130503-base,04339,Xã Yên Thắng,Xã,135,,2025-06-30,Q10838169,existing,verified,Q10838169,predecessor exact-folded-name+terminal-district+ward-class+batched-wbgetentities
 w-2130505-base,04306,Xã Tân Phượng,Xã,135,,2025-06-30,Q10830763,existing,verified,Q10830763,predecessor exact-folded-name+terminal-district+ward-class+batched-wbgetentities
 w-2130507-base,04309,Xã Lâm Thượng,Xã,135,,2025-06-30,Q142254245,new,manual,,predecessor CREATE batch #296722
