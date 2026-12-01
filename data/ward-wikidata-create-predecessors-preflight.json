@@ -7,7 +7,7 @@
     "wikidata_write_performed": false
   },
   "input_fingerprints": {
-    "manifest_content_sha256": "b5eb2334a433cbdc7707cf78e78e9e308115ebef093a784bf3caf65580cfd81c",
+    "manifest_content_sha256": "b20f25f22002b81086ab03da87fbfcf41a05e6e2e620d929bb0ae7b7fde6b617",
     "data/ward-wikidata-predecessor-unresolved-candidates.json": "1e6d5f396ecac412d447438bdab432e1f2413002c1321fbef618aa0055a38458",
     "data/ward-wikidata-predecessor-article-candidates.json": "7dcb50a96df783bdc6c073974c32b49bbddef49c71bc09cea3696463b1696301",
     "data/ward-wikidata-predecessor-context-candidates.json": "db0d0bbe95d1174ef06116293434d3d92ef45a43a8ad675e3445cc71ef32064d",

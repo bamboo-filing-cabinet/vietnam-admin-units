@@ -451,9 +451,10 @@
       "parent_qid": "Q10767737",
       "quickstatements_status": "DONE",
       "quickstatements_message": "",
-      "result": "created",
-      "wikidata_qid": "Q142280105",
-      "qid_status": "new"
+      "result": "duplicate-of-existing",
+      "wikidata_qid": "Q10801329",
+      "qid_status": "existing",
+      "merge_note": "Q142280105 (created) duplicates pre-existing Q10801329 (Phường Ninh Giang). Our pipeline incorrectly assigned Q10801329 to successor w-14533-2025-07-01; after correction Q10801329 is freed for the predecessor. Q142280105 should be merged into Q10801329 on Wikidata."
     },
     {
       "sequence": 28,

@@ -547,9 +547,10 @@
       "parent_qid": "Q6438915",
       "quickstatements_status": "DONE",
       "quickstatements_message": "",
-      "result": "created",
-      "wikidata_qid": "Q142280341",
-      "qid_status": "new"
+      "result": "duplicate-of-existing",
+      "wikidata_qid": "Q5003626",
+      "qid_status": "existing",
+      "merge_note": "Q142280341 (created) duplicates pre-existing Q5003626 (Thị trấn Buôn Trấp). Our pipeline incorrectly assigned Q5003626 to successor w-24538-2025-07-01; after correction Q5003626 is freed for the predecessor. Q142280341 should be merged into Q5003626 on Wikidata."
     },
     {
       "sequence": 34,

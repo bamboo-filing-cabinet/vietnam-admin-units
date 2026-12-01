@@ -10,10 +10,10 @@
   },
   "input_fingerprints": {
     "data/ward-history.json": "c5d42635f1994be730cd6ebadaba3f0b1b7beb26cf4609114c8a7d7d96e80ba6",
-    "mappings/wards-qid.csv": "c5ecde21db24eadfa0eb24b7c2b938a2dde85e6d574f30cd3c708fec8bd1aae0",
+    "mappings/wards-qid.csv": "46409d6a021256b9c5e8ddb639505d3c7eadaf532f0c9c3ad603ddcd6c368e91",
     "mappings/provinces-qid.csv": "fac70b6899cc23c1e9514d025b14b45fc807f80a9cbf542731cef6341b72d828",
     "data/ward-legal-sources.json": "cf616087017ce369d504ce34a2274d4f5a5ff0ba56139cdb968051ee3e5c84a7",
-    "data/ward-wikidata-review-decisions.json": "496ef4f99ca1e2bd01e71e95be5237a12b96704e2742c4400a99b054cddaffd3"
+    "data/ward-wikidata-review-decisions.json": "c59bbece29d1bd6a92a95fab34c31c12f81dec478389862a2d02fba949371763"
   },
   "audit": {
     "items": 0,

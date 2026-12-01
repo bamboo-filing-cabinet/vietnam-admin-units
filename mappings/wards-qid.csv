@@ -182,7 +182,7 @@ w-01392-2006-11-11,01392,Thị trấn Xuân Hòa,Thị trấn,045,2006-11-11,202
 w-01392-2025-07-01,01392,Xã Trường Hà,Xã,04,2025-07-01,,Q10828842,existing,matched,Q10828842,qlever-label+current-province+batched-wbgetentities
 w-01393-2025-07-01,01393,Xã Lũng Nặm,Xã,04,2025-07-01,,Q10788213,existing,matched,Q10788213,qlever-label+current-province+batched-wbgetentities
 w-01414-2025-07-01,01414,Xã Tổng Cọt,Xã,04,2025-07-01,,Q16480155,existing,matched,Q16480155,qlever-label+current-province+batched-wbgetentities
-w-01438-2025-07-01,01438,Xã Hà Quảng,Xã,04,2025-07-01,,Q10840461,existing,manual,Q2647812|Q10840461,review 2026-09-02.39: current Hà Quảng xã page selects Q10840461 despite stale statements
+w-01438-2025-07-01,01438,Xã Hà Quảng,Xã,04,2025-07-01,,Q142089135,existing,manual,Q2647812|Q10840461|Q142089135,"review 2026-09-02.39: SUPERSEDED 2026-11-28: Q10840461 is the pre-existing predecessor (Xã Đào Ngạn, dissolved 2020); Q142089135 is the correct successor. See fix-predecessor-qid-misassignment-audit batch"
 w-01447-2025-07-01,01447,Xã Trà Lĩnh,Xã,04,2025-07-01,,Q10771225,existing,matched,Q2446007|Q10771225,qlever-label+current-province+batched-wbgetentities
 w-01456-2025-07-01,01456,Xã Quang Hán,Xã,04,2025-07-01,,Q10809982,existing,matched,Q10809982,qlever-label+current-province+batched-wbgetentities
 w-01465-2025-07-01,01465,Xã Quang Trung,Xã,04,2025-07-01,,Q10810059,existing,manual,Q1983931|Q10810042|Q10810044|Q10810045|Q10810046|Q10810047|Q10810049|Q10810051|Q10810052|Q10810053|Q10810056|Q10810057|Q10810059|Q10810060|Q10810061|Q10810062|Q10810063|Q10810065|Q10810067|Q10810068|Q10810069|Q10810070|Q10810071|Q10810072|Q10810073|Q10810502|Q10810503|Q10810504|Q135152223,review 2026-09-02.01: viwiki identity and the pre-2020 Trà Lĩnh parent select Q10810059
@@ -3415,7 +3415,7 @@ w-1170737-base,14518,Xã Gia Tiến,Xã,373,,2024-12-31,,,deferred-historical,,
 w-1170739-base,14521,Xã Gia Sinh,Xã,373,,2025-06-30,Q10761374,existing,verified,Q10761374,predecessor broad exact-vi-name+terminal-district+ward-class+batched-wbgetentities
 w-1170741-base,14524,Xã Gia Phong,Xã,373,,2025-06-30,Q10761365,existing,verified,Q10761365,predecessor exact-folded-name+terminal-district+ward-class+batched-wbgetentities
 w-1170901-base,14344,Phường Ninh Khánh,Phường,374,,2025-06-30,Q10801352,existing,verified,Q10801352,predecessor unique-matching-viwiki-article+exact-tier+different-name-successor+batched-wbgetentities
-w-1170903-base,14530,Phường Ninh Giang,Phường,374,,2025-06-30,Q142280105,new,manual,,predecessor CREATE batch #297096
+w-1170903-base,14530,Phường Ninh Giang,Phường,374,,2025-06-30,Q10801329,existing,manual,Q10801329,predecessor CREATE batch #297096
 w-1170905-base,14533,Xã Trường Yên,Xã,374,,2025-06-30,Q10828990,existing,verified,Q10828990,predecessor exact-folded-name+terminal-district+ward-class+batched-wbgetentities
 w-1170907-base,14536,Xã Ninh Khang,Xã,374,,2025-06-30,Q10801350,existing,verified,Q10801350,predecessor exact-vietnamese-name+exact-tier+historical-parent-or-successor-context+batched-wbgetentities
 w-1170909-base,14539,Xã Ninh Mỹ,Xã,374,,2024-12-31,,,deferred-historical,,
@@ -3740,7 +3740,7 @@ w-14494-2025-07-01,14494,Xã Gia Trấn,Xã,37,2025-07-01,,Q10761396,existing,ma
 w-14500-2025-07-01,14500,Xã Đại Hoàng,Xã,37,2025-07-01,,Q131459567,existing,manual,Q131459567,review 2026-09-02.51: current Đại Hoàng page selects predecessor item Q131459567
 w-14524-2025-07-01,14524,Xã Gia Phong,Xã,37,2025-07-01,,Q10761364,existing,manual,Q10761364|Q10761365|Q32267960,review 2026-09-02.01: live viwiki page selects Q10761364 from a duplicate-item cluster
 w-14527-2004-06-30,14527,Phường Ninh Mỹ,Phường,374,2004-06-30,2025-06-30,Q10801358,existing,manual,Q10801358,predecessor review 2026-09-08.06: exact name and the Ninh Mỹ article identify the former ward; its description places it in present-day Hoa Lư and its stale commune class reflects the pre-ward identity
-w-14533-2025-07-01,14533,Phường Tây Hoa Lư,Phường,37,2025-07-01,,Q10801329,existing,manual,Q10801329,review 2026-09-02.51: current Tây Hoa Lư page selects predecessor item Q10801329
+w-14533-2025-07-01,14533,Phường Tây Hoa Lư,Phường,37,2025-07-01,,Q141266010,existing,manual,Q10801329|Q141266010,review 2026-09-02.51: SUPERSEDED 2026-11-28: Q10801329 is the pre-existing predecessor (Phường Ninh Giang); Q141266010 is the correct successor. Duplicate Q142280105 needs merge into Q10801329. See fix-predecessor-qid-misassignment-audit batch
 w-14560-2025-07-01,14560,Xã Yên Khánh,Xã,37,2025-07-01,,Q24955604,existing,manual,Q8052185|Q24955604|Q32595370,review 2026-09-02.23: current Yên Khánh xã page selects Q24955604
 w-14563-2025-07-01,14563,Xã Khánh Thiện,Xã,37,2025-07-01,,Q10779641,existing,matched,Q10779639|Q10779641,qlever-label+current-province+batched-wbgetentities
 w-14566-2025-07-01,14566,Phường Đông Hoa Lư,Phường,37,2025-07-01,,Q10779633,existing,manual,Q10779633,review 2026-09-02.51: current Đông Hoa Lư page selects predecessor item Q10779633
@@ -7087,7 +7087,7 @@ w-24502-2025-07-01,24502,Xã Ea Phê,Xã,66,2025-07-01,,Q10757802,existing,match
 w-24505-2025-07-01,24505,Xã Ea Knuếc,Xã,66,2025-07-01,,Q10757776,existing,matched,Q10757776,qlever-label+current-province+batched-wbgetentities
 w-24526-2025-07-01,24526,Xã Tân Tiến,Xã,66,2025-07-01,,Q10830915,existing,matched,Q2014618|Q7862101|Q7862102|Q10830905|Q10830906|Q10830908|Q10830909|Q10830911|Q10830912|Q10830913|Q10830915|Q10830916|Q10830918|Q10830920|Q10830921|Q10830922|Q10830925|Q32587702|Q130437802,qlever-label+current-province+batched-wbgetentities
 w-24529-2025-07-01,24529,Xã Vụ Bổn,Xã,66,2025-07-01,,Q10834244,existing,matched,Q10834244,qlever-label+current-province+batched-wbgetentities
-w-24538-2025-07-01,24538,Xã Krông Ana,Xã,66,2025-07-01,,Q5003626,existing,manual,Q5003626|Q6438915,review 2026-09-02.64: current Krông Ana xã page selects predecessor item Q5003626
+w-24538-2025-07-01,24538,Xã Krông Ana,Xã,66,2025-07-01,,Q141268148,existing,manual,Q5003626|Q6438915|Q141268148,review 2026-09-02.64: SUPERSEDED 2026-11-28: Q5003626 is the pre-existing predecessor (Thị trấn Buôn Trấp); Q141268148 is the correct successor. Duplicate Q142280341 needs merge into Q5003626. See fix-predecessor-qid-misassignment-audit batch
 w-24540-2007-09-11,24540,Xã Ea Ning,Xã,657,2007-09-11,2025-06-30,Q142255654,new,manual,,predecessor CREATE batch #296722
 w-24540-2025-07-01,24540,Xã Ea Ning,Xã,66,2025-07-01,,Q10757801,existing,matched,Q10757801,qlever-label+current-province+batched-wbgetentities
 w-24544-2025-07-01,24544,Xã Ea Ktur,Xã,66,2025-07-01,,Q10757787,existing,matched,Q10757787,qlever-label+current-province+batched-wbgetentities
@@ -11910,7 +11910,7 @@ w-6052113-base,24172,Xã Hòa Phú,Xã,643,,2025-06-30,Q142280178,new,manual,,pr
 w-6052115-base,24655,Xã Tâm Thắng,Xã,662,,2025-06-30,Q16480516,existing,verified,Q16480516,predecessor exact-folded-name+terminal-district+ward-class+batched-wbgetentities
 w-6052116-base,24658,Xã Cư Knia,Xã,662,,2025-06-30,Q10752203,existing,verified,Q10752203,predecessor exact-folded-name+terminal-district+ward-class+batched-wbgetentities
 w-6052117-base,24661,Xã Trúc Sơn,Xã,662,,2025-06-30,Q10828658,existing,verified,Q10828658,predecessor exact-folded-name+terminal-district+ward-class+batched-wbgetentities
-w-6052301-base,24538,Thị trấn Buôn Trấp,Thị trấn,655,,2025-06-30,Q142280341,new,manual,,predecessor CREATE batch #297102
+w-6052301-base,24538,Thị trấn Buôn Trấp,Thị trấn,655,,2025-06-30,Q5003626,existing,manual,Q5003626,predecessor CREATE batch #297102
 w-6052303-base,24541,Xã Cư Ê Wi,Xã,657,,2025-06-30,Q10752221,existing,verified,Q10752221,predecessor exact-folded-name+terminal-district+ward-class+batched-wbgetentities
 w-6052305-base,24544,Xã Ea Ktur,Xã,657,,2025-06-30,Q142280342,new,manual,,predecessor CREATE batch #297102
 w-6052307-base,24547,Xã Ea Tiêu,Xã,657,,2025-06-30,Q10757828,existing,verified,Q10757828,predecessor exact-folded-name+terminal-district+ward-class+batched-wbgetentities

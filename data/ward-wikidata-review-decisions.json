@@ -7288,13 +7288,15 @@
         {
           "candidate_qids_checked": [
             "Q2647812",
-            "Q10840461"
+            "Q10840461",
+            "Q142089135"
           ],
           "local_id": "w-01438-2025-07-01",
-          "mapping_note": "current Hà Quảng xã page selects Q10840461 despite stale statements",
+          "mapping_note": "SUPERSEDED 2026-11-28: Q10840461 is the pre-existing predecessor (Xã Đào Ngạn, dissolved 2020); Q142089135 is the correct successor. See fix-predecessor-qid-misassignment-audit batch",
           "outcome": "assign",
-          "rationale": "Q10840461 owns the current `Hà Quảng (xã)` page, whose introduction identifies the 2025 Cao Bằng commune. Its label and parent still identify Đào Ngạn; Q2647812 is the former district.",
-          "wikidata_qid": "Q10840461"
+          "rationale": "Q10840461 has P1366→Q142089135 on Wikidata. Our pipeline incorrectly auto-matched Q10840461 to this successor because the viwiki article was rewritten. Q142089135 is the correct successor item.",
+          "wikidata_qid": "Q142089135",
+          "qid_status": "existing"
         },
         {
           "candidate_qids_checked": [
@@ -8954,13 +8956,15 @@
         },
         {
           "candidate_qids_checked": [
-            "Q10801329"
+            "Q10801329",
+            "Q141266010"
           ],
           "local_id": "w-14533-2025-07-01",
-          "mapping_note": "current Tây Hoa Lư page selects predecessor item Q10801329",
+          "mapping_note": "SUPERSEDED 2026-11-28: Q10801329 is the pre-existing predecessor (Phường Ninh Giang); Q141266010 is the correct successor. Duplicate Q142280105 needs merge into Q10801329. See fix-predecessor-qid-misassignment-audit batch",
           "outcome": "assign",
-          "rationale": "Q10801329 owns the current Tây Hoa Lư page and represents predecessor Ninh Giang. Its label, class, description, and parent remain stale.",
-          "wikidata_qid": "Q10801329"
+          "rationale": "Q10801329 has P1366→Q141266010 on Wikidata. Our pipeline incorrectly assigned Q10801329 to this successor because the viwiki article was rewritten. Q141266010 is the correct successor item.",
+          "wikidata_qid": "Q141266010",
+          "qid_status": "existing"
         },
         {
           "candidate_qids_checked": [
@@ -10666,13 +10670,15 @@
         {
           "candidate_qids_checked": [
             "Q6438915",
-            "Q5003626"
+            "Q5003626",
+            "Q141268148"
           ],
           "local_id": "w-24538-2025-07-01",
-          "mapping_note": "current Krông Ana xã page selects predecessor item Q5003626",
+          "mapping_note": "SUPERSEDED 2026-11-28: Q5003626 is the pre-existing predecessor (Thị trấn Buôn Trấp); Q141268148 is the correct successor. Duplicate Q142280341 needs merge into Q5003626. See fix-predecessor-qid-misassignment-audit batch",
           "outcome": "assign",
-          "rationale": "Q5003626 owns the current `Krông Ana (xã)` page and represents predecessor Buôn Trấp. Its label, town class, parent, and Vietnamese description remain stale. Q6438915 is the former district.",
-          "wikidata_qid": "Q5003626"
+          "rationale": "Q5003626 has P1366→Q141268148 on Wikidata. Our pipeline incorrectly assigned Q5003626 to this successor because the viwiki article was rewritten. Q141268148 is the correct successor item.",
+          "wikidata_qid": "Q141268148",
+          "qid_status": "existing"
         },
         {
           "candidate_qids_checked": [],
