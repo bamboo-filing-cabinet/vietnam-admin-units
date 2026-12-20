@@ -1,9 +1,10 @@
 """Offline, fail-closed preparation for ward Wikidata statements.
 
 This module does not write to Wikidata. It builds the reviewed CREATE package
-for current wards that have no item and records whether the 2025 lineage is
-ready for a separate statement batch. Lineage rendering refuses to run unless
-every predecessor and successor has a QID.
+for current wards that have no item and records whether every 2025 lineage edge
+has QIDs and a reference. The lineage claims themselves are defined in
+``ward_lineage_intent``; this offline readiness is necessary, not sufficient,
+for uploading them.
 
 Usage:
   uv run python -m vn_admin_units.ward_emit --audit
@@ -19,7 +20,7 @@ import re
 from collections import Counter
 from pathlib import Path
 
-from vn_admin_units.core import p31_target, predecessor_ends, ref_s854, wd_date
+from vn_admin_units.core import p31_target, ref_s854, wd_date
 from vn_admin_units.ward_create_preflight import (
     REPORT_PATH as CREATE_PREFLIGHT_REPORT,
     _canonical_title,
@@ -453,44 +454,6 @@ def build_emission_readiness(
         },
         "blockers": blockers,
     }
-
-
-def emit_ward_lineage_quickstatements(history: dict, mapping_rows: list[dict]) -> str:
-    """Render the 2025 succession graph, but only after complete QID closure."""
-    readiness = build_emission_readiness(history, mapping_rows)
-    if not readiness["gates"]["ward_lineage_emit_ready"]:
-        details = ", ".join(
-            f"{row['gate']}={row['missing']}" for row in readiness["blockers"]
-        )
-        raise ValueError(f"ward lineage emission is blocked: {details}")
-
-    qids = {row["local_id"]: row["wikidata_qid"] for row in mapping_rows}
-    lines = []
-    seen = set()
-    for edge in history["lineage_edges"]:
-        if edge["effective_date"] != REFORM_DATE:
-            continue
-        if not predecessor_ends(edge["relation"]):
-            raise ValueError(
-                f"unsupported non-ending 2025 ward relation: {edge['relation']}"
-            )
-        predecessor = qids[edge["predecessor"]]
-        successor = qids[edge["successor"]]
-        if predecessor == successor:
-            raise ValueError(f"same-QID ward lineage edge: {edge['predecessor']} -> {edge['successor']}")
-        date = wd_date(edge["effective_date"])
-        ref = ref_s854(edge["reference_url"])
-        candidates = [
-            f"{predecessor}\tP576\t{date}\t{ref}",
-            f"{predecessor}\tP7888\t{successor}\tP585\t{date}\t{ref}",
-            f"{predecessor}\tP1366\t{successor}\tP585\t{date}\t{ref}",
-            f"{successor}\tP1365\t{predecessor}\tP585\t{date}\t{ref}",
-        ]
-        for line in candidates:
-            if line not in seen:
-                seen.add(line)
-                lines.append(line)
-    return "\n".join(lines) + "\n"
 
 
 def _load_inputs() -> tuple[dict, list[dict], list[dict], dict, dict]:

@@ -2,14 +2,11 @@ import csv
 import json
 from pathlib import Path
 
-import pytest
-
 from vn_admin_units.ward_emit import (
     build_current_creation_preflight_status,
     build_current_creation_manifest,
     build_emission_readiness,
     emit_creation_item,
-    emit_ward_lineage_quickstatements,
     render_creation_statements,
 )
 
@@ -111,7 +108,7 @@ def test_creation_renderer_escapes_wikidata_strings():
     assert 'LAST\tSviwiki\t"Mẫu \\"mới\\""' in rendered
 
 
-def test_lineage_emitter_fails_closed_when_any_endpoint_lacks_qid():
+def test_lineage_readiness_is_blocked_when_any_endpoint_lacks_qid():
     old = _entity("w-old", "Xã Cũ", "90001", "001", valid_to="2025-06-30")
     new = _entity("w-new", "Xã Mới", "00001", "01")
     history = {
@@ -133,35 +130,9 @@ def test_lineage_emitter_fails_closed_when_any_endpoint_lacks_qid():
 
     assert readiness["audit"]["reform_edges_with_both_qids"] == 0
     assert readiness["gates"]["ward_lineage_emit_ready"] is False
-    with pytest.raises(ValueError, match="historical_predecessor_qids=1"):
-        emit_ward_lineage_quickstatements(history, mapping)
-
-
-def test_lineage_emitter_renders_complete_referenced_bidirectional_edge():
-    old = _entity("w-old", "Xã Cũ", "90001", "001", valid_to="2025-06-30")
-    new = _entity("w-new", "Xã Mới", "00001", "01")
-    history = {
-        "entities": [old, new],
-        "lineage_edges": [{
-            "predecessor": "w-old",
-            "successor": "w-new",
-            "relation": "merged_into",
-            "effective_date": "2025-07-01",
-            "reference_url": "https://example.test/ref",
-        }],
-    }
-    mapping = [
-        _mapping(old, qid="Q1", status="matched"),
-        _mapping(new, qid="Q2", status="matched"),
+    assert [(row["gate"], row["missing"]) for row in readiness["blockers"]] == [
+        ("historical_predecessor_qids", 1),
     ]
-
-    rendered = emit_ward_lineage_quickstatements(history, mapping)
-
-    assert "Q1\tP576\t+2025-07-01T00:00:00Z/11" in rendered
-    assert "Q1\tP7888\tQ2\tP585\t+2025-07-01T00:00:00Z/11" in rendered
-    assert "Q1\tP1366\tQ2\tP585\t+2025-07-01T00:00:00Z/11" in rendered
-    assert "Q2\tP1365\tQ1\tP585\t+2025-07-01T00:00:00Z/11" in rendered
-    assert rendered.count('S854\t"https://example.test/ref"') == 4
 
 
 def test_committed_graph_tracks_preflighted_current_creation_gap():
