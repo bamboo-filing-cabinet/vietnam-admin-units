@@ -2,3 +2,6 @@
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# In-progress live fetch; the finished snapshot is committed instead.
+data/raw/wikidata/.ward-lineage-live.partial.jsonl

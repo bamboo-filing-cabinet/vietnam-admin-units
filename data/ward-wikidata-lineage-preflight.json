@@ -1,0 +1,3143 @@
+{
+  "schema_version": 1,
+  "scope": {
+    "tier": "ward",
+    "effective_date": "2025-07-01",
+    "wikidata_write_performed": false,
+    "purpose": "lineage intent versus live Wikidata"
+  },
+  "input_fingerprints": {
+    "data/ward-wikidata-lineage-intent.json": "da9f7db9d65ccb552260ca98a4a1837913851c939cf9f695e4d1810520df986d",
+    "mappings/wards-qid.csv": "c2ccfd06b356efb3f4efca4da4331b6b5f5cf20264f744845d48de2e5a7789b4",
+    "mappings/districts-qid.csv": "11bf60f5a1d9ff7c9e384e62589c8a3091651d4910b87c736dc986f80401c021",
+    "data/raw/wikidata/ward-lineage-live.json.gz": "6e15380efb4b393098576cc8ac7432213b6a043dec525b8f77fa0d460106539e"
+  },
+  "audit": {
+    "endpoint_items": 13351,
+    "oldest_item_retrieved_at": "2026-12-18T05:12:50Z",
+    "claims": 34013,
+    "status_counts": {
+      "absent": 31681,
+      "complete": 217,
+      "conflict": 23,
+      "held": 1999,
+      "incomplete": 93
+    },
+    "status_by_property": {
+      "P1365": {
+        "absent": 9582,
+        "held": 857,
+        "incomplete": 19
+      },
+      "P1366": {
+        "absent": 9529,
+        "held": 857,
+        "incomplete": 72
+      },
+      "P571": {
+        "absent": 2750,
+        "complete": 217,
+        "held": 222
+      },
+      "P576": {
+        "absent": 9820,
+        "conflict": 23,
+        "held": 63,
+        "incomplete": 2
+      }
+    },
+    "items_with_issues": 285,
+    "issue_counts": {
+      "predecessor:deleted": 13,
+      "predecessor:dissolved-before-reform": 6,
+      "predecessor:no-class": 17,
+      "predecessor:other-successor": 12,
+      "predecessor:redirected": 6,
+      "predecessor:unexpected-class": 9,
+      "successor:already-dissolved": 6,
+      "successor:already-replaced": 8,
+      "successor:deleted": 1,
+      "successor:inception-before-reform": 16,
+      "successor:no-class": 125,
+      "successor:other-predecessor": 1,
+      "successor:redirected": 4,
+      "successor:unexpected-class": 62
+    },
+    "edges_awaiting_review": 2,
+    "reverse_scan_done": false,
+    "unmapped_claimants": null
+  },
+  "issues": [
+    {
+      "code": "deleted",
+      "side": "predecessor",
+      "local_id": "w-00692-2005-08-24",
+      "name_vi": "Phường Ngọc Hà",
+      "qid": "Q10800608",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "deleted",
+      "side": "predecessor",
+      "local_id": "w-14823-2009-12-09",
+      "name_vi": "Phường Phú Sơn",
+      "qid": "Q10806061",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "deleted",
+      "side": "predecessor",
+      "local_id": "w-2011739-base",
+      "name_vi": "Xã Tân Nam",
+      "qid": "Q30919591",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "deleted",
+      "side": "predecessor",
+      "local_id": "w-2110713-base",
+      "name_vi": "Xã Minh Hương",
+      "qid": "Q30919878",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "deleted",
+      "side": "predecessor",
+      "local_id": "w-2150307-base",
+      "name_vi": "Xã Tân Quang",
+      "qid": "Q10830769",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "deleted",
+      "side": "predecessor",
+      "local_id": "w-2151519-base",
+      "name_vi": "Xã Tân Hòa",
+      "qid": "Q10830467",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "deleted",
+      "side": "predecessor",
+      "local_id": "w-2151529-base",
+      "name_vi": "Xã Lương Phú",
+      "qid": "Q10788365",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "deleted",
+      "side": "predecessor",
+      "local_id": "w-28940-2009-02-24",
+      "name_vi": "Xã Tân Hội",
+      "qid": "Q10830538",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "deleted",
+      "side": "predecessor",
+      "local_id": "w-5031707-base",
+      "name_vi": "Xã Ninh Phước",
+      "qid": "Q142280167",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "deleted",
+      "side": "predecessor",
+      "local_id": "w-8110113-base",
+      "name_vi": "Phường 7",
+      "qid": "Q10806814",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "deleted",
+      "side": "predecessor",
+      "local_id": "w-8110115-base",
+      "name_vi": "Phường 8",
+      "qid": "Q10806834",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "deleted",
+      "side": "predecessor",
+      "local_id": "w-8110129-base",
+      "name_vi": "Xã Phú Nhuận",
+      "qid": "Q10806046",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "deleted",
+      "side": "predecessor",
+      "local_id": "w-8110509-base",
+      "name_vi": "Xã Hòa Nghĩa",
+      "qid": "Q49053936",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "dissolved-before-reform",
+      "side": "predecessor",
+      "local_id": "w-1012129-base",
+      "name_vi": "Phường Đại Mỗ",
+      "qid": "Q32599619",
+      "detail": "+2013-12-27T00:00:00Z/11",
+      "detail_mapped_to": [],
+      "claims_held": 11
+    },
+    {
+      "code": "dissolved-before-reform",
+      "side": "predecessor",
+      "local_id": "w-1130511-base",
+      "name_vi": "Xã Mỹ Lộc",
+      "qid": "Q10796793",
+      "detail": "+2024-09-01T00:00:00Z/11",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "dissolved-before-reform",
+      "side": "predecessor",
+      "local_id": "w-8031705-base",
+      "name_vi": "Xã Định An",
+      "qid": "Q10841783",
+      "detail": "+2025-01-07T00:00:00Z/11",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "dissolved-before-reform",
+      "side": "predecessor",
+      "local_id": "w-8031707-base",
+      "name_vi": "Xã Định Yên",
+      "qid": "Q10841829",
+      "detail": "+2025-01-07T00:00:00Z/11",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "dissolved-before-reform",
+      "side": "predecessor",
+      "local_id": "w-8031913-base",
+      "name_vi": "Xã Tân Thành",
+      "qid": "Q10830834",
+      "detail": "+2025-01-07T00:00:00Z/11",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "dissolved-before-reform",
+      "side": "predecessor",
+      "local_id": "w-8031915-base",
+      "name_vi": "Xã Tân Phước",
+      "qid": "Q10830758",
+      "detail": "+2025-01-07T00:00:00Z/11",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "no-class",
+      "side": "predecessor",
+      "local_id": "w-03980-2025-02-01",
+      "name_vi": "Phường Mộc Lỵ",
+      "qid": "Q131552576",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "no-class",
+      "side": "predecessor",
+      "local_id": "w-03984-2025-02-01",
+      "name_vi": "Phường Cờ Đỏ",
+      "qid": "Q131552569",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "no-class",
+      "side": "predecessor",
+      "local_id": "w-1050741-base",
+      "name_vi": "Xã Tam Hiệp",
+      "qid": "Q10823786",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "no-class",
+      "side": "predecessor",
+      "local_id": "w-1060101-base",
+      "name_vi": "Phường Tiền Ninh Vệ",
+      "qid": "Q131304517",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "no-class",
+      "side": "predecessor",
+      "local_id": "w-1091321-base",
+      "name_vi": "Xã Hải Thắng",
+      "qid": "Q131534383",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "no-class",
+      "side": "predecessor",
+      "local_id": "w-1110539-base",
+      "name_vi": "Phường Tân Tựu",
+      "qid": "Q131552382",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "no-class",
+      "side": "predecessor",
+      "local_id": "w-1150349-base",
+      "name_vi": "Xã Trang Bảo Xá",
+      "qid": "Q130494242",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "no-class",
+      "side": "predecessor",
+      "local_id": "w-1150927-base",
+      "name_vi": "Xã Phong Dương Tiến",
+      "qid": "Q130494251",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "no-class",
+      "side": "predecessor",
+      "local_id": "w-1150965-base",
+      "name_vi": "Xã Xuân Quang Động",
+      "qid": "Q130494248",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "no-class",
+      "side": "predecessor",
+      "local_id": "w-2131111-base",
+      "name_vi": "Xã Thành Thịnh",
+      "qid": "Q131553568",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "no-class",
+      "side": "predecessor",
+      "local_id": "w-3030731-base",
+      "name_vi": "Xã Phổng Ly",
+      "qid": "Q131323915",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "no-class",
+      "side": "predecessor",
+      "local_id": "w-3031921-base",
+      "name_vi": "Xã Chiềng Chung",
+      "qid": "Q131552554",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "no-class",
+      "side": "predecessor",
+      "local_id": "w-3051011-base",
+      "name_vi": "Xã Hợp Phong",
+      "qid": "Q86008301",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "no-class",
+      "side": "predecessor",
+      "local_id": "w-4033525-base",
+      "name_vi": "Xã Thượng Tân Lộc",
+      "qid": "Q86012133",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "no-class",
+      "side": "predecessor",
+      "local_id": "w-4111539-base",
+      "name_vi": "Xã A Roàng",
+      "qid": "Q10730382",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "no-class",
+      "side": "predecessor",
+      "local_id": "w-5110707-base",
+      "name_vi": "Xã Xuân Đồng",
+      "qid": "Q130437791",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "no-class",
+      "side": "predecessor",
+      "local_id": "w-8031533-base",
+      "name_vi": "Xã Tân Hội Trung",
+      "qid": "Q10830546",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "other-successor",
+      "side": "predecessor",
+      "local_id": "w-2130519-base",
+      "name_vi": "Xã Minh Xuân",
+      "qid": "Q10794019",
+      "detail": "Q10838175",
+      "detail_mapped_to": [
+        "w-2130501-base"
+      ],
+      "claims_held": 3
+    },
+    {
+      "code": "other-successor",
+      "side": "predecessor",
+      "local_id": "w-4110301-base",
+      "name_vi": "Phường Phong Thu",
+      "qid": "Q10805478",
+      "detail": "Q141627776",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "other-successor",
+      "side": "predecessor",
+      "local_id": "w-4110321-base",
+      "name_vi": "Xã Phong Mỹ",
+      "qid": "Q10805454",
+      "detail": "Q141627776",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "other-successor",
+      "side": "predecessor",
+      "local_id": "w-4110329-base",
+      "name_vi": "Xã Phong Xuân",
+      "qid": "Q10805496",
+      "detail": "Q141627776",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "other-successor",
+      "side": "predecessor",
+      "local_id": "w-6010503-base",
+      "name_vi": "Xã Đắk Ang",
+      "qid": "Q10841416",
+      "detail": "Q135447267",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "other-successor",
+      "side": "predecessor",
+      "local_id": "w-6010505-base",
+      "name_vi": "Xã Đắk Dục",
+      "qid": "Q10841424",
+      "detail": "Q135447267",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "other-successor",
+      "side": "predecessor",
+      "local_id": "w-6010507-base",
+      "name_vi": "Xã Đắk Nông",
+      "qid": "Q32600586",
+      "detail": "Q135447267",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "other-successor",
+      "side": "predecessor",
+      "local_id": "w-6071507-base",
+      "name_vi": "Xã Tân Châu",
+      "qid": "Q10830395",
+      "detail": "Q135447754",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "other-successor",
+      "side": "predecessor",
+      "local_id": "w-6071517-base",
+      "name_vi": "Xã Liên Đầm",
+      "qid": "Q10786597",
+      "detail": "Q135447754",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "other-successor",
+      "side": "predecessor",
+      "local_id": "w-6071519-base",
+      "name_vi": "Xã Gung Ré",
+      "qid": "Q10763238",
+      "detail": "Q135447754",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "other-successor",
+      "side": "predecessor",
+      "local_id": "w-8110521-base",
+      "name_vi": "Xã Hưng Khánh Trung B",
+      "qid": "Q10771343",
+      "detail": "Q141361910",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "other-successor",
+      "side": "predecessor",
+      "local_id": "w-8131509-base",
+      "name_vi": "Xã Hưng Yên",
+      "qid": "Q10771420",
+      "detail": "Q141473743",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "redirected",
+      "side": "predecessor",
+      "local_id": "w-2050315-base",
+      "name_vi": "Xã Hợp Thành",
+      "qid": "Q32275796",
+      "detail": "Q10772374",
+      "detail_mapped_to": [
+        "w-02680-2025-07-01"
+      ],
+      "claims_held": 3
+    },
+    {
+      "code": "redirected",
+      "side": "predecessor",
+      "local_id": "w-2051323-base",
+      "name_vi": "Xã Tả Van",
+      "qid": "Q32589143",
+      "detail": "Q10831536",
+      "detail_mapped_to": [
+        "w-03037-2025-07-01"
+      ],
+      "claims_held": 3
+    },
+    {
+      "code": "redirected",
+      "side": "predecessor",
+      "local_id": "w-2051935-base",
+      "name_vi": "Xã Dương Quỳ",
+      "qid": "Q32266758",
+      "detail": "Q10757598",
+      "detail_mapped_to": [
+        "w-03106-2025-07-01"
+      ],
+      "claims_held": 3
+    },
+    {
+      "code": "redirected",
+      "side": "predecessor",
+      "local_id": "w-3010303-base",
+      "name_vi": "Xã Lê Lợi",
+      "qid": "Q32281204",
+      "detail": "Q10787716",
+      "detail_mapped_to": [
+        "w-03487-2025-07-01"
+      ],
+      "claims_held": 3
+    },
+    {
+      "code": "redirected",
+      "side": "predecessor",
+      "local_id": "w-7130939-base",
+      "name_vi": "Xã Tây Hoà",
+      "qid": "Q142255883",
+      "detail": "Q2108076",
+      "detail_mapped_to": [
+        "w-22255-2025-07-01"
+      ],
+      "claims_held": 3
+    },
+    {
+      "code": "redirected",
+      "side": "predecessor",
+      "local_id": "w-8190601-base",
+      "name_vi": "Thị trấn Cù Lao Dung",
+      "qid": "Q142256554",
+      "detail": "Q10752075",
+      "detail_mapped_to": [
+        "w-31633-2025-07-01"
+      ],
+      "claims_held": 3
+    },
+    {
+      "code": "unexpected-class",
+      "side": "predecessor",
+      "local_id": "w-1070305-base",
+      "name_vi": "Phường Phả Lại",
+      "qid": "Q97365465",
+      "detail": "Q123705|Q19953632|Q7884789",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "unexpected-class",
+      "side": "predecessor",
+      "local_id": "w-2151321-base",
+      "name_vi": "Xã Phú Thịnh",
+      "qid": "Q31987982",
+      "detail": "Q12357832",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "unexpected-class",
+      "side": "predecessor",
+      "local_id": "w-3050303-base",
+      "name_vi": "Xã Nánh Nghê",
+      "qid": "Q61128011",
+      "detail": "Q486972",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "unexpected-class",
+      "side": "predecessor",
+      "local_id": "w-4070737-base",
+      "name_vi": "Xã Quảng Lưu",
+      "qid": "Q142280146",
+      "detail": "Q4167836",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "unexpected-class",
+      "side": "predecessor",
+      "local_id": "w-4110501-base",
+      "name_vi": "Thị trấn Sịa",
+      "qid": "Q10823526",
+      "detail": "Q11266439",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "unexpected-class",
+      "side": "predecessor",
+      "local_id": "w-7010103-base",
+      "name_vi": "Phường Đa Kao",
+      "qid": "Q31994881",
+      "detail": "Q123705|Q15642541|Q19953632",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "unexpected-class",
+      "side": "predecessor",
+      "local_id": "w-7090907-base",
+      "name_vi": "Xã Biên Giới",
+      "qid": "Q10740269",
+      "detail": "Q11266439",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "unexpected-class",
+      "side": "predecessor",
+      "local_id": "w-8150213-base",
+      "name_vi": "Xã Hoả Tiến",
+      "qid": "Q10771919",
+      "detail": "Q1190554",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "unexpected-class",
+      "side": "predecessor",
+      "local_id": "w-8230901-base",
+      "name_vi": "Thị trấn Cái Nước",
+      "qid": "Q142280229",
+      "detail": "Q124964",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "already-dissolved",
+      "side": "successor",
+      "local_id": "w-06994-2025-07-01",
+      "name_vi": "Đặc khu Vân Đồn",
+      "qid": "Q7913303",
+      "detail": "+2025-07-01T00:00:00Z/11",
+      "detail_mapped_to": [],
+      "claims_held": 25
+    },
+    {
+      "code": "already-dissolved",
+      "side": "successor",
+      "local_id": "w-07192-2025-07-01",
+      "name_vi": "Đặc khu Cô Tô",
+      "qid": "Q2689646",
+      "detail": "+2025-07-01T00:00:00Z/11",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "already-dissolved",
+      "side": "successor",
+      "local_id": "w-07942-2025-07-01",
+      "name_vi": "Phường Phú Thọ",
+      "qid": "Q10770583",
+      "detail": "+2019-12-01T00:00:00Z/11",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "already-dissolved",
+      "side": "successor",
+      "local_id": "w-19945-2025-07-01",
+      "name_vi": "Xã Phú Vinh",
+      "qid": "Q10832676",
+      "detail": "+2025-07-00T00:00:00Z/10",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "already-dissolved",
+      "side": "successor",
+      "local_id": "w-20285-2025-07-01",
+      "name_vi": "Phường Ngũ Hành Sơn",
+      "qid": "Q7022659",
+      "detail": "+2025-07-01T00:00:00Z/11",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "already-dissolved",
+      "side": "successor",
+      "local_id": "w-31108-2025-07-01",
+      "name_vi": "Đặc khu Kiên Hải",
+      "qid": "Q6405291",
+      "detail": "+2025-07-01T00:00:00Z/11",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "already-replaced",
+      "side": "successor",
+      "local_id": "w-07942-2025-07-01",
+      "name_vi": "Phường Phú Thọ",
+      "qid": "Q10770583",
+      "detail": "Q128214455",
+      "detail_mapped_to": [
+        "w-4013109-base"
+      ],
+      "claims_held": 7
+    },
+    {
+      "code": "already-replaced",
+      "side": "successor",
+      "local_id": "w-09247-2025-07-01",
+      "name_vi": "Phường Quế Võ",
+      "qid": "Q10810887",
+      "detail": "Q134980449",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "already-replaced",
+      "side": "successor",
+      "local_id": "w-21115-2025-07-01",
+      "name_vi": "Xã Trà Bồng",
+      "qid": "Q10828552",
+      "detail": "Q142210639",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "already-replaced",
+      "side": "successor",
+      "local_id": "w-22255-2025-07-01",
+      "name_vi": "Xã Tây Hòa",
+      "qid": "Q2108076",
+      "detail": "Q2701405",
+      "detail_mapped_to": [
+        "w-26281-2025-07-01"
+      ],
+      "claims_held": 9
+    },
+    {
+      "code": "already-replaced",
+      "side": "successor",
+      "local_id": "w-24235-2025-07-01",
+      "name_vi": "Xã Buôn Đôn",
+      "qid": "Q6440527",
+      "detail": "Q141274888",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "already-replaced",
+      "side": "successor",
+      "local_id": "w-28901-2025-07-01",
+      "name_vi": "Xã Hưng Khánh Trung",
+      "qid": "Q5965301",
+      "detail": "Q141361910",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "already-replaced",
+      "side": "successor",
+      "local_id": "w-28969-2025-07-01",
+      "name_vi": "Xã Thành Thới",
+      "qid": "Q10825584",
+      "detail": "Q141370096",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "already-replaced",
+      "side": "successor",
+      "local_id": "w-30316-2025-07-01",
+      "name_vi": "Phường Châu Đốc",
+      "qid": "Q2240825",
+      "detail": "Q141453162",
+      "detail_mapped_to": [],
+      "claims_held": 11
+    },
+    {
+      "code": "deleted",
+      "side": "successor",
+      "local_id": "w-30985-2025-07-01",
+      "name_vi": "Xã An Biên",
+      "qid": "Q8776151",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "inception-before-reform",
+      "side": "successor",
+      "local_id": "w-00637-2025-07-01",
+      "name_vi": "Phường Đại Mỗ",
+      "qid": "Q10841119",
+      "detail": "+2013-12-27T00:00:00Z/11",
+      "detail_mapped_to": [],
+      "claims_held": 17
+    },
+    {
+      "code": "inception-before-reform",
+      "side": "successor",
+      "local_id": "w-02215-2025-07-01",
+      "name_vi": "Phường Minh Xuân",
+      "qid": "Q10794020",
+      "detail": "+1975-12-27T00:00:00Z/11",
+      "detail_mapped_to": [],
+      "claims_held": 15
+    },
+    {
+      "code": "inception-before-reform",
+      "side": "successor",
+      "local_id": "w-03006-2025-07-01",
+      "name_vi": "Phường Sa Pa",
+      "qid": "Q1000140",
+      "detail": "+2020-01-01T00:00:00Z/11",
+      "detail_mapped_to": [],
+      "claims_held": 13
+    },
+    {
+      "code": "inception-before-reform",
+      "side": "successor",
+      "local_id": "w-06886-2025-07-01",
+      "name_vi": "Xã Hải Lạng",
+      "qid": "Q10771651",
+      "detail": "+1965-00-00T00:00:00Z/9",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "inception-before-reform",
+      "side": "successor",
+      "local_id": "w-07525-2025-07-01",
+      "name_vi": "Phường Chũ",
+      "qid": "Q2580178",
+      "detail": "+1957-00-00T00:00:00Z/9",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "inception-before-reform",
+      "side": "successor",
+      "local_id": "w-13708-2025-07-01",
+      "name_vi": "Phường Mỹ Lộc",
+      "qid": "Q128243560",
+      "detail": "+2024-09-01T00:00:00Z/11",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "inception-before-reform",
+      "side": "successor",
+      "local_id": "w-14845-2025-07-01",
+      "name_vi": "Xã Mường Lát",
+      "qid": "Q10796394",
+      "detail": "+2003-11-21T00:00:00Z/11",
+      "detail_mapped_to": [],
+      "claims_held": 3
+    },
+    {
+      "code": "inception-before-reform",
+      "side": "successor",
+      "local_id": "w-16549-2025-07-01",
+      "name_vi": "Xã Tiên Trang",
+      "qid": "Q127860487",
+      "detail": "+2019-12-01T00:00:00Z/11",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "inception-before-reform",
+      "side": "successor",
+      "local_id": "w-16732-2025-07-01",
+      "name_vi": "Phường Cửa Lò",
+      "qid": "Q778493",
+      "detail": "+1994-08-29T00:00:00Z/11",
+      "detail_mapped_to": [],
+      "claims_held": 15
+    },
+    {
+      "code": "inception-before-reform",
+      "side": "successor",
+      "local_id": "w-17476-2025-07-01",
+      "name_vi": "Xã Minh Châu",
+      "qid": "Q116839730",
+      "detail": "+2020-01-01T00:00:00Z/11",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "inception-before-reform",
+      "side": "successor",
+      "local_id": "w-19360-2025-07-01",
+      "name_vi": "Phường Quảng Trị",
+      "qid": "Q1320413",
+      "detail": "+1989-09-16T00:00:00Z/11",
+      "detail_mapped_to": [],
+      "claims_held": 11
+    },
+    {
+      "code": "inception-before-reform",
+      "side": "successor",
+      "local_id": "w-25750-2025-07-01",
+      "name_vi": "Phường Phú Lợi",
+      "qid": "Q1901452",
+      "detail": "+2003-10-12T00:00:00Z/11",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "inception-before-reform",
+      "side": "successor",
+      "local_id": "w-26704-2025-07-01",
+      "name_vi": "Phường Phú Mỹ",
+      "qid": "Q2332949",
+      "detail": "+1994-06-02T00:00:00Z/11",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "inception-before-reform",
+      "side": "successor",
+      "local_id": "w-26782-2025-07-01",
+      "name_vi": "Phường Tân Thới Hiệp",
+      "qid": "Q10830898",
+      "detail": "+1997-01-06T00:00:00Z/11",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "inception-before-reform",
+      "side": "successor",
+      "local_id": "w-29938-2025-07-01",
+      "name_vi": "Xã Tân Thành",
+      "qid": "Q10830855",
+      "detail": "+1865-00-00T00:00:00Z/9",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "inception-before-reform",
+      "side": "successor",
+      "local_id": "w-31150-2025-07-01",
+      "name_vi": "Phường An Bình",
+      "qid": "Q10733126",
+      "detail": "+2004-01-02T00:00:00Z/11",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-00103-2025-07-01",
+      "name_vi": "Phường Tây Hồ",
+      "qid": "Q135485194",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 19
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-00508-2025-07-01",
+      "name_vi": "Xã Vĩnh Thanh",
+      "qid": "Q135657047",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 13
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-01807-2025-07-01",
+      "name_vi": "Xã Thạch An",
+      "qid": "Q139792461",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-02620-2025-07-01",
+      "name_vi": "Xã Sơn Thuỷ",
+      "qid": "Q136677585",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-04000-2025-07-01",
+      "name_vi": "Xã Đoàn Kết",
+      "qid": "Q131552385",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-09604-2025-07-01",
+      "name_vi": "Phường Tùng Thiện",
+      "qid": "Q137576247",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 13
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-09616-2025-07-01",
+      "name_vi": "Xã Đoài Phương",
+      "qid": "Q135183933",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-09817-2025-07-01",
+      "name_vi": "Xã Ô Diên",
+      "qid": "Q135651901",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 19
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-10231-2025-07-01",
+      "name_vi": "Xã Thượng Phúc",
+      "qid": "Q135398056",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 11
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-10645-2025-07-01",
+      "name_vi": "Xã An Phú",
+      "qid": "Q131548698",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-11050-2025-07-01",
+      "name_vi": "Xã Gia Phúc",
+      "qid": "Q131366318",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 17
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-11140-2025-07-01",
+      "name_vi": "Xã Lạc Phượng",
+      "qid": "Q131548699",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-11167-2025-07-01",
+      "name_vi": "Xã Tân An",
+      "qid": "Q131552277",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-12133-2025-07-01",
+      "name_vi": "Phường Đường Hào",
+      "qid": "Q137218806",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 11
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-12511-2025-07-01",
+      "name_vi": "Xã Minh Thọ",
+      "qid": "Q139501817",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-13021-2025-07-01",
+      "name_vi": "Xã Ái Quốc",
+      "qid": "Q130494264",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-13063-2025-07-01",
+      "name_vi": "Xã Nam Tiền Hải",
+      "qid": "Q137218775",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-13066-2025-07-01",
+      "name_vi": "Xã Hưng Phú",
+      "qid": "Q137218615",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-13159-2025-07-01",
+      "name_vi": "Xã Hồng Vũ",
+      "qid": "Q130494235",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-13531-2025-07-01",
+      "name_vi": "Xã Bình Giang",
+      "qid": "Q136688028",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-14014-2025-07-01",
+      "name_vi": "Xã Nam Đồng",
+      "qid": "Q136679307",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-14203-2025-07-01",
+      "name_vi": "Xã Giao Phúc",
+      "qid": "Q137258864",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-14500-2025-07-01",
+      "name_vi": "Xã Đại Hoàng",
+      "qid": "Q131459567",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-14869-2025-07-01",
+      "name_vi": "Xã Hồi Xuân",
+      "qid": "Q135183814",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-14872-2025-07-01",
+      "name_vi": "Xã Trung Thành",
+      "qid": "Q135183935",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-14878-2025-07-01",
+      "name_vi": "Xã Phú Lệ",
+      "qid": "Q135183925",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-14896-2025-07-01",
+      "name_vi": "Xã Hiền Kiệt",
+      "qid": "Q135183918",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-14902-2025-07-01",
+      "name_vi": "Xã Nam Xuân",
+      "qid": "Q135183888",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-14908-2025-07-01",
+      "name_vi": "Xã Thiên Phủ",
+      "qid": "Q135183893",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-14932-2025-07-01",
+      "name_vi": "Xã Điền Quang",
+      "qid": "Q135198252",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-14950-2025-07-01",
+      "name_vi": "Xã Điền Lư",
+      "qid": "Q135198274",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-14953-2025-07-01",
+      "name_vi": "Xã Quý Lương",
+      "qid": "Q135199855",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-14959-2025-07-01",
+      "name_vi": "Xã Cổ Lũng",
+      "qid": "Q135202411",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-14974-2025-07-01",
+      "name_vi": "Xã Văn Nho",
+      "qid": "Q135198232",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-14980-2025-07-01",
+      "name_vi": "Xã Thiết Ống",
+      "qid": "Q135198190",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15001-2025-07-01",
+      "name_vi": "Xã Trung Hạ",
+      "qid": "Q135184445",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15016-2025-07-01",
+      "name_vi": "Xã Quan Sơn",
+      "qid": "Q135184385",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15019-2025-07-01",
+      "name_vi": "Xã Tam Lư",
+      "qid": "Q135184170",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15043-2025-07-01",
+      "name_vi": "Xã Giao An",
+      "qid": "Q135197925",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15049-2025-07-01",
+      "name_vi": "Xã Văn Phú",
+      "qid": "Q135197793",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15058-2025-07-01",
+      "name_vi": "Xã Đồng Lương",
+      "qid": "Q135197620",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15085-2025-07-01",
+      "name_vi": "Xã Thạch Lập",
+      "qid": "Q135207575",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15091-2025-07-01",
+      "name_vi": "Xã Ngọc Liên",
+      "qid": "Q135207587",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 11
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15106-2025-07-01",
+      "name_vi": "Xã Nguyệt Ấn",
+      "qid": "Q135207605",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15112-2025-07-01",
+      "name_vi": "Xã Kiên Thọ",
+      "qid": "Q135207610",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15124-2025-07-01",
+      "name_vi": "Xã Minh Sơn",
+      "qid": "Q135207598",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15142-2025-07-01",
+      "name_vi": "Xã Cẩm Thạch",
+      "qid": "Q135207633",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15148-2025-07-01",
+      "name_vi": "Xã Cẩm Tú",
+      "qid": "Q135207648",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15163-2025-07-01",
+      "name_vi": "Xã Cẩm Vân",
+      "qid": "Q135207650",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15178-2025-07-01",
+      "name_vi": "Xã Cẩm Tân",
+      "qid": "Q135207657",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15187-2025-07-01",
+      "name_vi": "Xã Kim Tân",
+      "qid": "Q135209831",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 13
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15190-2025-07-01",
+      "name_vi": "Xã Vân Du",
+      "qid": "Q135209845",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15211-2025-07-01",
+      "name_vi": "Xã Thạch Bình",
+      "qid": "Q135210464",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15250-2025-07-01",
+      "name_vi": "Xã Ngọc Trạo",
+      "qid": "Q135209918",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15349-2025-07-01",
+      "name_vi": "Xã Vĩnh Lộc",
+      "qid": "Q135181092",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 11
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15382-2025-07-01",
+      "name_vi": "Xã Biện Thượng",
+      "qid": "Q135181320",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15505-2025-07-01",
+      "name_vi": "Xã Thọ Long",
+      "qid": "Q135179965",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 11
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15520-2025-07-01",
+      "name_vi": "Xã Xuân Hòa",
+      "qid": "Q135179984",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 11
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15544-2025-07-01",
+      "name_vi": "Xã Lam Sơn",
+      "qid": "Q135179994",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15553-2025-07-01",
+      "name_vi": "Xã Sao Vàng",
+      "qid": "Q135179989",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15568-2025-07-01",
+      "name_vi": "Xã Thọ Lập",
+      "qid": "Q135179995",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15574-2025-07-01",
+      "name_vi": "Xã Xuân Tín",
+      "qid": "Q135180040",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15592-2025-07-01",
+      "name_vi": "Xã Xuân Lập",
+      "qid": "Q135180047",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15634-2025-07-01",
+      "name_vi": "Xã Luận Thành",
+      "qid": "Q135232457",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15643-2025-07-01",
+      "name_vi": "Xã Thắng Lộc",
+      "qid": "Q135232954",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15658-2025-07-01",
+      "name_vi": "Xã Xuân Chinh",
+      "qid": "Q135232974",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15661-2025-07-01",
+      "name_vi": "Xã Tân Thành",
+      "qid": "Q135232464",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15667-2025-07-01",
+      "name_vi": "Xã Thọ Bình",
+      "qid": "Q135183599",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15682-2025-07-01",
+      "name_vi": "Xã Hợp Tiến",
+      "qid": "Q135183691",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 11
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15715-2025-07-01",
+      "name_vi": "Xã Tân Ninh",
+      "qid": "Q135183784",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15724-2025-07-01",
+      "name_vi": "Xã Đồng Tiến",
+      "qid": "Q135183801",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15754-2025-07-01",
+      "name_vi": "Xã Thọ Ngọc",
+      "qid": "Q135183632",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15763-2025-07-01",
+      "name_vi": "Xã Thọ Phú",
+      "qid": "Q135183662",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 11
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15766-2025-07-01",
+      "name_vi": "Xã An Nông",
+      "qid": "Q135183716",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15853-2025-07-01",
+      "name_vi": "Phường Đông Tiến",
+      "qid": "Q135107843",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 15
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-15925-2025-07-01",
+      "name_vi": "Phường Nguyệt Viên",
+      "qid": "Q135107850",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-16033-2025-07-01",
+      "name_vi": "Xã Đông Thành",
+      "qid": "Q135113513",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-16078-2025-07-01",
+      "name_vi": "Xã Vạn Lộc",
+      "qid": "Q135114020",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 11
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-16108-2025-07-01",
+      "name_vi": "Xã Tân Tiến",
+      "qid": "Q135114076",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-16138-2025-07-01",
+      "name_vi": "Xã Hồ Vương",
+      "qid": "Q135114075",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-16171-2025-07-01",
+      "name_vi": "Xã Ba Đình",
+      "qid": "Q135114131",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-16177-2025-07-01",
+      "name_vi": "Xã Xuân Bình",
+      "qid": "Q135224933",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-16186-2025-07-01",
+      "name_vi": "Xã Hóa Quỳ",
+      "qid": "Q135224942",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-16222-2025-07-01",
+      "name_vi": "Xã Thanh Quân",
+      "qid": "Q135224976",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-16225-2025-07-01",
+      "name_vi": "Xã Thượng Ninh",
+      "qid": "Q135224876",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-16234-2025-07-01",
+      "name_vi": "Xã Xuân Du",
+      "qid": "Q135224985",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-16249-2025-07-01",
+      "name_vi": "Xã Mậu Lâm",
+      "qid": "Q135224994",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-16264-2025-07-01",
+      "name_vi": "Xã Yên Thọ",
+      "qid": "Q135232416",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-16378-2025-07-01",
+      "name_vi": "Phường Đông Sơn",
+      "qid": "Q135107842",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 17
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-16516-2025-07-01",
+      "name_vi": "Phường Nam Sầm Sơn",
+      "qid": "Q135107860",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-16597-2025-07-01",
+      "name_vi": "Phường Hải Lĩnh",
+      "qid": "Q135107987",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-16609-2025-07-01",
+      "name_vi": "Phường Đào Duy Từ",
+      "qid": "Q135108132",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-16645-2025-07-01",
+      "name_vi": "Phường Hải Bình",
+      "qid": "Q135108139",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-18100-2025-07-01",
+      "name_vi": "Phường Trần Phú",
+      "qid": "Q136950365",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-18115-2025-07-01",
+      "name_vi": "Phường Bắc Hồng Lĩnh",
+      "qid": "Q136950457",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-18118-2025-07-01",
+      "name_vi": "Phường Nam Hồng Lĩnh",
+      "qid": "Q136950435",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-18754-2025-07-01",
+      "name_vi": "Phường Sông Trí",
+      "qid": "Q136950397",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-18823-2025-07-01",
+      "name_vi": "Phường Vũng Áng",
+      "qid": "Q136950424",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-18832-2025-07-01",
+      "name_vi": "Phường Hoành Sơn",
+      "qid": "Q136950389",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-19372-2025-07-01",
+      "name_vi": "Xã Vĩnh Hoàng",
+      "qid": "Q137507191",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-19654-2025-07-01",
+      "name_vi": "Xã Triệu Cơ",
+      "qid": "Q137384948",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-19828-2025-07-01",
+      "name_vi": "Phường Phong Phú",
+      "qid": "Q131534177",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-20194-2025-07-01",
+      "name_vi": "Phường Hải Vân",
+      "qid": "Q141179020",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-20200-2025-07-01",
+      "name_vi": "Phường Hòa Khánh",
+      "qid": "Q141179022",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-20257-2025-07-01",
+      "name_vi": "Phường Hòa Cường",
+      "qid": "Q136353359",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-20587-2025-07-01",
+      "name_vi": "Xã Gò Nổi",
+      "qid": "Q109432287",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-22177-2025-07-01",
+      "name_vi": "Xã Vân Hòa",
+      "qid": "Q86011921",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-22435-2025-07-01",
+      "name_vi": "Xã Cam Hiệp",
+      "qid": "Q138680592",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 13
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-22480-2025-07-01",
+      "name_vi": "Xã Nam Cam Ranh",
+      "qid": "Q138776781",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-22546-2025-07-01",
+      "name_vi": "Xã Bắc Ninh Hòa",
+      "qid": "Q138778370",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-22552-2025-07-01",
+      "name_vi": "Xã Tây Ninh Hòa",
+      "qid": "Q138778614",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-22558-2025-07-01",
+      "name_vi": "Xã Hòa Trí",
+      "qid": "Q138778444",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-22591-2025-07-01",
+      "name_vi": "Phường Hòa Thắng",
+      "qid": "Q138778327",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-22612-2025-07-01",
+      "name_vi": "Xã Trung Khánh Vĩnh",
+      "qid": "Q138779758",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-22615-2025-07-01",
+      "name_vi": "Xã Bắc Khánh Vĩnh",
+      "qid": "Q138779751",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-22624-2025-07-01",
+      "name_vi": "Xã Tây Khánh Vĩnh",
+      "qid": "Q138779745",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-22648-2025-07-01",
+      "name_vi": "Xã Nam Khánh Vĩnh",
+      "qid": "Q138779741",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-22708-2025-07-01",
+      "name_vi": "Xã Suối Dầu",
+      "qid": "Q138777212",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-22720-2025-07-01",
+      "name_vi": "Xã Tây Khánh Sơn",
+      "qid": "Q138777145",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-22732-2025-07-01",
+      "name_vi": "Xã Đông Khánh Sơn",
+      "qid": "Q138777090",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-31147-2025-07-01",
+      "name_vi": "Phường Tân An",
+      "qid": "Q137010257",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-31480-2025-07-01",
+      "name_vi": "Phường Long Phú 1",
+      "qid": "Q10786877",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-31717-2025-07-01",
+      "name_vi": "Xã Hòa Tú",
+      "qid": "Q136717939",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-31783-2025-07-01",
+      "name_vi": "Phường Vĩnh Châu",
+      "qid": "Q137162266",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "no-class",
+      "side": "successor",
+      "local_id": "w-31918-2025-07-01",
+      "name_vi": "Xã Vĩnh Mỹ",
+      "qid": "Q136675936",
+      "detail": "",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "other-predecessor",
+      "side": "successor",
+      "local_id": "w-20107-2025-07-01",
+      "name_vi": "Xã Phú Lộc",
+      "qid": "Q136470521",
+      "detail": "Q10806003",
+      "detail_mapped_to": [
+        "w-31756-2025-07-01"
+      ],
+      "claims_held": 7
+    },
+    {
+      "code": "redirected",
+      "side": "successor",
+      "local_id": "w-07375-2025-07-01",
+      "name_vi": "Xã Lạng Giang",
+      "qid": "Q135044395",
+      "detail": "Q141504842",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "redirected",
+      "side": "successor",
+      "local_id": "w-15286-2025-07-01",
+      "name_vi": "Xã Hoạt Giang",
+      "qid": "Q135113498",
+      "detail": "Q128214455",
+      "detail_mapped_to": [
+        "w-4013109-base"
+      ],
+      "claims_held": 9
+    },
+    {
+      "code": "redirected",
+      "side": "successor",
+      "local_id": "w-31168-2025-07-01",
+      "name_vi": "Phường Bình Thủy",
+      "qid": "Q137473596",
+      "detail": "Q10742589",
+      "detail_mapped_to": [
+        "w-8150103-base"
+      ],
+      "claims_held": 7
+    },
+    {
+      "code": "redirected",
+      "side": "successor",
+      "local_id": "w-31942-2025-07-01",
+      "name_vi": "Phường Giá Rai",
+      "qid": "Q137800152",
+      "detail": "Q137599955",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-00235-2025-07-01",
+      "name_vi": "Phường Đống Đa",
+      "qid": "Q135471182",
+      "detail": "Q1195098",
+      "detail_mapped_to": [],
+      "claims_held": 13
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-00562-2025-07-01",
+      "name_vi": "Xã Thuận An",
+      "qid": "Q136350703",
+      "detail": "Q56061",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-03244-2025-07-01",
+      "name_vi": "Xã Sáng Nhè",
+      "qid": "Q137392468",
+      "detail": "Q5153984",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-05569-2025-07-01",
+      "name_vi": "Xã Định Hóa",
+      "qid": "Q137383278",
+      "detail": "Q56061",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-05611-2025-07-01",
+      "name_vi": "Xã Phú Lương",
+      "qid": "Q137597213",
+      "detail": "Q5153984",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-09367-2025-07-01",
+      "name_vi": "Phường Từ Sơn",
+      "qid": "Q134980459",
+      "detail": "Q1195098",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-09694-2025-07-01",
+      "name_vi": "Xã Suối Hai",
+      "qid": "Q135405502",
+      "detail": "Q15284",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-09856-2025-07-01",
+      "name_vi": "Xã Dương Hòa",
+      "qid": "Q135184062",
+      "detail": "Q3266850",
+      "detail_mapped_to": [],
+      "claims_held": 11
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-09955-2025-07-01",
+      "name_vi": "Xã Thạch Thất",
+      "qid": "Q137604337",
+      "detail": "Q3266850",
+      "detail_mapped_to": [],
+      "claims_held": 13
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-10402-2025-07-01",
+      "name_vi": "Xã Ứng Hòa",
+      "qid": "Q137554861",
+      "detail": "Q3266850",
+      "detail_mapped_to": [],
+      "claims_held": 17
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-10756-2025-07-01",
+      "name_vi": "Xã Lai Khê",
+      "qid": "Q131552286",
+      "detail": "Q3266850",
+      "detail_mapped_to": [],
+      "claims_held": 13
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-13285-2025-07-01",
+      "name_vi": "Phường Phủ Lý",
+      "qid": "Q136688000",
+      "detail": "Q1195098",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-13363-2025-07-01",
+      "name_vi": "Phường Tiên Sơn",
+      "qid": "Q136688027",
+      "detail": "Q1195098",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-13402-2025-07-01",
+      "name_vi": "Phường Kim Thanh",
+      "qid": "Q136688013",
+      "detail": "Q1195098",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-13489-2025-07-01",
+      "name_vi": "Xã Thanh Lâm",
+      "qid": "Q136687995",
+      "detail": "Q3266850",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-13504-2025-07-01",
+      "name_vi": "Xã Bình Lục",
+      "qid": "Q136688025",
+      "detail": "Q3266850",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-14362-2025-07-01",
+      "name_vi": "Phường Tam Điệp",
+      "qid": "Q136708199",
+      "detail": "Q1195098",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-14464-2025-07-01",
+      "name_vi": "Xã Gia Viễn",
+      "qid": "Q136687993",
+      "detail": "Q3266850",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-14701-2025-07-01",
+      "name_vi": "Xã Yên Mô",
+      "qid": "Q136687846",
+      "detail": "Q3266850",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-14758-2025-07-01",
+      "name_vi": "Phường Hàm Rồng",
+      "qid": "Q135107953",
+      "detail": "Q1195098",
+      "detail_mapped_to": [],
+      "claims_held": 11
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-14812-2025-07-01",
+      "name_vi": "Phường Bỉm Sơn",
+      "qid": "Q135107864",
+      "detail": "Q1195098",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-14923-2025-07-01",
+      "name_vi": "Xã Bá Thước",
+      "qid": "Q135198172",
+      "detail": "Q3266850",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-14956-2025-07-01",
+      "name_vi": "Xã Pù Luông",
+      "qid": "Q135204483",
+      "detail": "Q3266850",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-15127-2025-07-01",
+      "name_vi": "Xã Cẩm Thủy",
+      "qid": "Q135207646",
+      "detail": "Q3266850",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-15271-2025-07-01",
+      "name_vi": "Xã Hà Trung",
+      "qid": "Q135113471",
+      "detail": "Q3266850",
+      "detail_mapped_to": [],
+      "claims_held": 11
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-15274-2025-07-01",
+      "name_vi": "Xã Hà Long",
+      "qid": "Q135113488",
+      "detail": "Q3266850",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-15361-2025-07-01",
+      "name_vi": "Xã Tây Đô",
+      "qid": "Q135181256",
+      "detail": "Q3266850",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-15499-2025-07-01",
+      "name_vi": "Xã Thọ Xuân",
+      "qid": "Q135179952",
+      "detail": "Q3266850",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-15664-2025-07-01",
+      "name_vi": "Xã Triệu Sơn",
+      "qid": "Q135183578",
+      "detail": "Q3266850",
+      "detail_mapped_to": [],
+      "claims_held": 11
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-15865-2025-07-01",
+      "name_vi": "Xã Hoằng Hóa",
+      "qid": "Q135116256",
+      "detail": "Q3266850",
+      "detail_mapped_to": [],
+      "claims_held": 13
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-16012-2025-07-01",
+      "name_vi": "Xã Hậu Lộc",
+      "qid": "Q135113566",
+      "detail": "Q3266850",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-16174-2025-07-01",
+      "name_vi": "Xã Như Xuân",
+      "qid": "Q135224858",
+      "detail": "Q3266850",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-16213-2025-07-01",
+      "name_vi": "Xã Thanh Phong",
+      "qid": "Q135224963",
+      "detail": "Q3266850",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-16228-2025-07-01",
+      "name_vi": "Xã Như Thanh",
+      "qid": "Q135232400",
+      "detail": "Q3266850",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-16531-2025-07-01",
+      "name_vi": "Phường Sầm Sơn",
+      "qid": "Q135107857",
+      "detail": "Q1195098",
+      "detail_mapped_to": [],
+      "claims_held": 15
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-16561-2025-07-01",
+      "name_vi": "Phường Tĩnh Gia",
+      "qid": "Q135108007",
+      "detail": "Q1195098",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-16594-2025-07-01",
+      "name_vi": "Phường Tân Dân",
+      "qid": "Q135107982",
+      "detail": "Q1195098",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-16777-2025-07-01",
+      "name_vi": "Xã Quỳ Châu",
+      "qid": "Q137222511",
+      "detail": "Q3266850",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-18652-2025-07-01",
+      "name_vi": "Phường Hà Huy Tập",
+      "qid": "Q136950356",
+      "detail": "Q486972",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-18859-2025-07-01",
+      "name_vi": "Phường Đồng Thuận",
+      "qid": "Q137844077",
+      "detail": "Q5153984",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-18922-2025-07-01",
+      "name_vi": "Xã Kim Điền",
+      "qid": "Q137853976",
+      "detail": "Q5153984",
+      "detail_mapped_to": [],
+      "claims_held": 5
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-18985-2025-07-01",
+      "name_vi": "Xã Tuyên Phú",
+      "qid": "Q137848100",
+      "detail": "Q5153984",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-18991-2025-07-01",
+      "name_vi": "Xã Tuyên Bình",
+      "qid": "Q138300051",
+      "detail": "Q5153984",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-18997-2025-07-01",
+      "name_vi": "Xã Tuyên Hóa",
+      "qid": "Q137848073",
+      "detail": "Q5153984",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-19051-2025-07-01",
+      "name_vi": "Xã Tân Gianh",
+      "qid": "Q137855521",
+      "detail": "Q5153984",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-19057-2025-07-01",
+      "name_vi": "Xã Quảng Trạch",
+      "qid": "Q138266360",
+      "detail": "Q5153984",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-19141-2025-07-01",
+      "name_vi": "Xã Bố Trạch",
+      "qid": "Q137844084",
+      "detail": "Q5153984",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-19207-2025-07-01",
+      "name_vi": "Xã Quảng Ninh",
+      "qid": "Q137853482",
+      "detail": "Q5153984",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-19225-2025-07-01",
+      "name_vi": "Xã Ninh Châu",
+      "qid": "Q137848138",
+      "detail": "Q5153984",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-19237-2025-07-01",
+      "name_vi": "Xã Trường Ninh",
+      "qid": "Q137847964",
+      "detail": "Q5153984",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-19255-2025-07-01",
+      "name_vi": "Xã Cam Hồng",
+      "qid": "Q137844098",
+      "detail": "Q5153984",
+      "detail_mapped_to": [],
+      "claims_held": 9
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-19288-2025-07-01",
+      "name_vi": "Xã Sen Ngư",
+      "qid": "Q137855532",
+      "detail": "Q5153984",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-19309-2025-07-01",
+      "name_vi": "Xã Trường Phú",
+      "qid": "Q137855663",
+      "detail": "Q5153984",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-19318-2025-07-01",
+      "name_vi": "Xã Kim Ngân",
+      "qid": "Q137854984",
+      "detail": "Q5153984",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-22420-2025-07-01",
+      "name_vi": "Phường Cam Ranh",
+      "qid": "Q136680042",
+      "detail": "Q486972",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-22489-2025-07-01",
+      "name_vi": "Xã Vạn Ninh",
+      "qid": "Q138778779",
+      "detail": "Q3266850",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-22498-2025-07-01",
+      "name_vi": "Xã Tu Bông",
+      "qid": "Q137215932",
+      "detail": "Q5153984",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-22651-2025-07-01",
+      "name_vi": "Xã Diên Khánh",
+      "qid": "Q137215889",
+      "detail": "Q56061",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-22714-2025-07-01",
+      "name_vi": "Xã Khánh Sơn",
+      "qid": "Q138777062",
+      "detail": "Q3266850",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-29926-2025-07-01",
+      "name_vi": "Xã Tân Hồng",
+      "qid": "Q135048255",
+      "detail": "Q1115575",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-30028-2025-07-01",
+      "name_vi": "Xã An Long",
+      "qid": "Q10733211",
+      "detail": "Q10840669",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    },
+    {
+      "code": "unexpected-class",
+      "side": "successor",
+      "local_id": "w-32227-2025-07-01",
+      "name_vi": "Xã Nguyễn Việt Khái",
+      "qid": "Q136675926",
+      "detail": "Q5153984",
+      "detail_mapped_to": [],
+      "claims_held": 7
+    }
+  ],
+  "conflicts": [
+    {
+      "property": "P576",
+      "local_id": "w-1010917-base",
+      "name_vi": "Phường Trung Liệt",
+      "qid": "Q10828324",
+      "target": null,
+      "detail": "+2025-06-16T00:00:00Z/11"
+    },
+    {
+      "property": "P576",
+      "local_id": "w-1070713-base",
+      "name_vi": "Xã Cẩm Việt",
+      "qid": "Q131552297",
+      "target": null,
+      "detail": "+2025-06-12T00:00:00Z/11"
+    },
+    {
+      "property": "P576",
+      "local_id": "w-1070715-base",
+      "name_vi": "Xã Tân Việt",
+      "qid": "Q10830966",
+      "target": null,
+      "detail": "+2025-06-12T00:00:00Z/11"
+    },
+    {
+      "property": "P576",
+      "local_id": "w-1150771-base",
+      "name_vi": "Xã Thái Thịnh",
+      "qid": "Q10825776",
+      "target": null,
+      "detail": "+2025-06-16T00:00:00Z/11"
+    },
+    {
+      "property": "P576",
+      "local_id": "w-2110101-base",
+      "name_vi": "Phường Tân Quang",
+      "qid": "Q10830771",
+      "target": null,
+      "detail": "+2025-06-16T00:00:00Z/11"
+    },
+    {
+      "property": "P576",
+      "local_id": "w-2110103-base",
+      "name_vi": "Phường Phan Thiết",
+      "qid": "Q10805078",
+      "target": null,
+      "detail": "+2025-06-16T00:00:00Z/11"
+    },
+    {
+      "property": "P576",
+      "local_id": "w-2110113-base",
+      "name_vi": "Phường Hưng Thành",
+      "qid": "Q10771395",
+      "target": null,
+      "detail": "+2025-06-16T00:00:00Z/11"
+    },
+    {
+      "property": "P576",
+      "local_id": "w-2210111-base",
+      "name_vi": "Phường Song Mai",
+      "qid": "Q2754347",
+      "target": null,
+      "detail": "+2025-06-16T00:00:00Z/11"
+    },
+    {
+      "property": "P576",
+      "local_id": "w-2210307-base",
+      "name_vi": "Thị trấn Phồn Xương",
+      "qid": "Q2188403",
+      "target": null,
+      "detail": "+2025-06-16T00:00:00Z/11"
+    },
+    {
+      "property": "P576",
+      "local_id": "w-2211907-base",
+      "name_vi": "Phường Tân Mỹ",
+      "qid": "Q1899052",
+      "target": null,
+      "detail": "+2025-06-16T00:00:00Z/11"
+    },
+    {
+      "property": "P576",
+      "local_id": "w-2251321-base",
+      "name_vi": "Xã Đồng Rui",
+      "qid": "Q10841993",
+      "target": null,
+      "detail": "+2025-07-23T00:00:00Z/11"
+    },
+    {
+      "property": "P576",
+      "local_id": "w-4051003-base",
+      "name_vi": "Thị trấn Vũ Quang",
+      "qid": "Q10833875",
+      "target": null,
+      "detail": "+2025-06-16T00:00:00Z/11"
+    },
+    {
+      "property": "P576",
+      "local_id": "w-4051005-base",
+      "name_vi": "Xã Thọ Điền",
+      "qid": "Q138776238",
+      "target": null,
+      "detail": "+2025-06-16T00:00:00Z/11"
+    },
+    {
+      "property": "P576",
+      "local_id": "w-4051009-base",
+      "name_vi": "Xã Đức Lĩnh",
+      "qid": "Q10842379",
+      "target": null,
+      "detail": "+2025-06-16T00:00:00Z/11"
+    },
+    {
+      "property": "P576",
+      "local_id": "w-4051011-base",
+      "name_vi": "Xã Đức Giang",
+      "qid": "Q10842342",
+      "target": null,
+      "detail": "+2025-06-16T00:00:00Z/11"
+    },
+    {
+      "property": "P576",
+      "local_id": "w-4051013-base",
+      "name_vi": "Xã Ân Phú",
+      "qid": "Q10838746",
+      "target": null,
+      "detail": "+2025-06-16T00:00:00Z/11"
+    },
+    {
+      "property": "P576",
+      "local_id": "w-4051015-base",
+      "name_vi": "Xã Hương Minh",
+      "qid": "Q10771479",
+      "target": null,
+      "detail": "+2025-06-16T00:00:00Z/11"
+    },
+    {
+      "property": "P576",
+      "local_id": "w-4051017-base",
+      "name_vi": "Xã Đức Bồng",
+      "qid": "Q10842331",
+      "target": null,
+      "detail": "+2025-06-16T00:00:00Z/11"
+    },
+    {
+      "property": "P576",
+      "local_id": "w-4051019-base",
+      "name_vi": "Xã Đức Hương",
+      "qid": "Q10842357",
+      "target": null,
+      "detail": "+2025-06-16T00:00:00Z/11"
+    },
+    {
+      "property": "P576",
+      "local_id": "w-4051021-base",
+      "name_vi": "Xã Quang Thọ",
+      "qid": "Q138776201",
+      "target": null,
+      "detail": "+2025-06-16T00:00:00Z/11"
+    },
+    {
+      "property": "P576",
+      "local_id": "w-4051023-base",
+      "name_vi": "Xã Đức Liên",
+      "qid": "Q10842366",
+      "target": null,
+      "detail": "+2025-06-16T00:00:00Z/11"
+    },
+    {
+      "property": "P576",
+      "local_id": "w-7010105-base",
+      "name_vi": "Phường Bến Nghé",
+      "qid": "Q10743439",
+      "target": null,
+      "detail": "+2025-06-16T00:00:00Z/11"
+    },
+    {
+      "property": "P576",
+      "local_id": "w-7012315-base",
+      "name_vi": "Phường Hiệp Thành",
+      "qid": "Q10767692",
+      "target": null,
+      "detail": "+2025-06-16T00:00:00Z/11"
+    }
+  ],
+  "unmapped_claimants": null
+}
