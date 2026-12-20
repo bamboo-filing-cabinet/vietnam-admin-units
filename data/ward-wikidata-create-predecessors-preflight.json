@@ -7,11 +7,11 @@
     "wikidata_write_performed": false
   },
   "input_fingerprints": {
-    "manifest_content_sha256": "b20f25f22002b81086ab03da87fbfcf41a05e6e2e620d929bb0ae7b7fde6b617",
-    "data/ward-wikidata-predecessor-unresolved-candidates.json": "1e6d5f396ecac412d447438bdab432e1f2413002c1321fbef618aa0055a38458",
-    "data/ward-wikidata-predecessor-article-candidates.json": "7dcb50a96df783bdc6c073974c32b49bbddef49c71bc09cea3696463b1696301",
-    "data/ward-wikidata-predecessor-context-candidates.json": "db0d0bbe95d1174ef06116293434d3d92ef45a43a8ad675e3445cc71ef32064d",
-    "data/ward-wikidata-predecessor-geonames-candidates.json": "9dc56127e1fcd3c44ac12ac38af510852ae6048ec16ac3490f76ea3eb8e15b83",
+    "manifest_content_sha256": "d8b0cbca1bc57bd8438ed0d31d943f29fd0ced9bf4f22d4e97b14f4596a4e65b",
+    "data/ward-wikidata-predecessor-unresolved-candidates.json": "583f0a8d55f29e220747b7c3e2809a256901ca06002ff551413e43e8320c70bd",
+    "data/ward-wikidata-predecessor-article-candidates.json": "906d4816bc57ea62f82cee44d85289ee03a18b681a09bb45e495d680bfcdc25e",
+    "data/ward-wikidata-predecessor-context-candidates.json": "e7ac59d354bc6161231c3d6d71ea44c46066b36584ecbc9d0948044163159dfa",
+    "data/ward-wikidata-predecessor-geonames-candidates.json": "e6bc53a1b793f3c9735584d39a305aba9c56b74889f72116f89a7559b5265862",
     "data/ward-wikidata-predecessor-gap-review-progress.json": "9004ae128c322d22ad8f677373b5ea4027ef3f51cf92af80b7db8fabe7323cb6"
   },
   "evidence": {

@@ -62,6 +62,22 @@ def _sparql_literal(value: str, language: str) -> str:
     return f"{json.dumps(value, ensure_ascii=False)}@{language}"
 
 
+def uncovered_terms(query: str, rows: list[dict]) -> set[str]:
+    """Return search literals the saved query lacks for these unresolved rows.
+
+    The saved discovery predates the predecessor CREATE batches. Refreshing it
+    would rediscover our own items as pre-existing, so a row that resolves later
+    must not force a refetch; only a name that was never searched does.
+    """
+    searched = {line.strip() for line in query.splitlines()}
+    return {
+        literal
+        for row in rows
+        for value, language in query_terms(row["name_vi"])
+        if (literal := _sparql_literal(value, language)) not in searched
+    }
+
+
 def render_query(rows: list[dict]) -> str:
     terms = sorted({
         term for row in rows for term in query_terms(row["name_vi"])
@@ -486,11 +502,9 @@ def audit(artifact: dict, predecessor_artifact: dict, mapping_rows: list[dict]) 
         issues.append("RAW-RESULT-INTEGRITY")
     if artifact["source"]["query_sha256"] != _sha256(QUERY_PATH):
         issues.append("QUERY-HASH")
-    if artifact["source"]["predecessor_artifact_sha256"] != _sha256(
-        PRIMARY_ARTIFACT_PATH
-    ):
-        issues.append("PREDECESSOR-ARTIFACT-HASH")
     unresolved = unresolved_rows(predecessor_artifact)
+    if uncovered_terms(QUERY_PATH.read_text(encoding="utf-8"), unresolved):
+        issues.append("QUERY-COVERAGE")
     if len(artifact["review"]) != len(unresolved):
         issues.append("REVIEW-ROW-COUNT")
     if {row["local_id"] for row in artifact["review"]} != {
@@ -554,9 +568,8 @@ def main(argv: list[str] | None = None) -> None:
     rows = unresolved_rows(predecessor_artifact)
     mapping = _read_csv(MAPPING)
     district_index = build_district_qid_index()
-    query = render_query(rows)
     if args.fetch:
-        _write(QUERY_PATH, query)
+        _write(QUERY_PATH, render_query(rows))
         path = fetch_result(rows)
         print(f"saved exact broad predecessor QLever result: {path}")
         artifact = build_review(
@@ -576,8 +589,10 @@ def main(argv: list[str] | None = None) -> None:
 
     rendered_mapping = apply_matches(mapping, artifact)
     if args.check:
-        if QUERY_PATH.read_text(encoding="utf-8") != query:
-            raise SystemExit(f"broad predecessor query is stale: {QUERY_PATH}")
+        if uncovered_terms(QUERY_PATH.read_text(encoding="utf-8"), rows):
+            raise SystemExit(
+                f"broad predecessor query misses unresolved names: {QUERY_PATH}"
+            )
         if CACHE_PATH.read_text(encoding="utf-8") != serialize_json(artifact):
             raise SystemExit(f"broad predecessor cache is stale: {CACHE_PATH}")
         action = "verified"

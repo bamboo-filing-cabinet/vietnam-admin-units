@@ -13,6 +13,7 @@ from vn_admin_units.ward_reconcile_predecessors_broad import (
     evaluate,
     parse_candidates,
     render_query,
+    uncovered_terms,
     unresolved_rows,
 )
 
@@ -144,6 +145,14 @@ def test_evaluation_prefers_the_only_viwiki_candidate():
     assert result["review"][0]["auto_candidate_qids"] == ["Q3"]
 
 
+def test_saved_query_covers_resolved_rows_but_not_new_names():
+    searched, added = _row(), {**_row(), "name_vi": "Xã Chưa Từng Tìm"}
+    query = render_query([searched, {**_row(), "name_vi": "Xã Đã Giải Quyết"}])
+
+    assert not uncovered_terms(query, [searched])
+    assert uncovered_terms(query, [searched, added])
+
+
 def test_committed_broad_artifact_and_query_are_reproducible():
     predecessor = json.loads(ARTIFACT_PATH.read_text(encoding="utf-8"))
     artifact = json.loads(CACHE_PATH.read_text(encoding="utf-8"))
@@ -152,8 +161,8 @@ def test_committed_broad_artifact_and_query_are_reproducible():
     ))
 
     assert rawcache.raw_is_verified(RAW_RESULT)
-    assert QUERY_PATH.read_text(encoding="utf-8") == render_query(
-        unresolved_rows(predecessor)
+    assert not uncovered_terms(
+        QUERY_PATH.read_text(encoding="utf-8"), unresolved_rows(predecessor),
     )
     assert artifact["audit"] == {
         "api_verified_candidates": 86,
@@ -161,20 +170,20 @@ def test_committed_broad_artifact_and_query_are_reproducible():
         "candidate_items": 10411,
         "classification_counts": {
             "ambiguous-verified-candidates": 2,
-            "assigned-item-only": 848,
+            "assigned-item-only": 847,
             "no-broad-candidate": 188,
-            "no-broad-district-candidate": 2444,
+            "no-broad-district-candidate": 2443,
             "qid-collision-preferred-exact-tier-other-row": 11,
             "verification-rejected": 17,
             "verified-unique": 66,
         },
         "query_result_rows": 15762,
         "query_terms": 10952,
-        "rows_with_any_candidate": 2540,
+        "rows_with_any_candidate": 2539,
         "rows_with_district_candidate": 96,
         "rows_with_verified_candidate": 79,
         "shortlisted_qids": 86,
-        "unresolved_predecessor_rows": 3576,
-        "unresolved_rows": 3510,
+        "unresolved_predecessor_rows": 3574,
+        "unresolved_rows": 3508,
     }
     assert not audit(artifact, predecessor, mapping)

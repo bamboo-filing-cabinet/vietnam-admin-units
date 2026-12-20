@@ -664,7 +664,13 @@ def fetch_report(
 ) -> tuple[str, dict]:
     items = manifest["items"]
     query = render_query(items)
-    qlever_payload = json.loads(_request_post_bytes(QLEVER_ENDPOINT, query, timeout=180))
+    if items:
+        qlever_payload = json.loads(
+            _request_post_bytes(QLEVER_ENDPOINT, query, timeout=180)
+        )
+    else:
+        # A completed package has nothing to look up; don't depend on the service.
+        qlever_payload = {"results": {"bindings": []}}
     if "results" not in qlever_payload or "bindings" not in qlever_payload["results"]:
         raise ValueError("QLever response is not a SPARQL results document")
     exact_candidates = parse_qlever_candidates(qlever_payload)

@@ -7833,7 +7833,7 @@ w-29467-2025-07-01,29467,Xã Tập Sơn,Xã,86,2025-07-01,,Q10831580,existing,ma
 w-29470-2004-06-30,29470,Xã Tân Sơn,Xã,849,2004-06-30,2025-06-30,Q16481422,existing,verified,Q16481422,predecessor exact-folded-name+terminal-district+ward-class+batched-wbgetentities
 w-29476-2025-07-01,29476,Xã Lưu Nghiệp Anh,Xã,86,2025-07-01,,Q10788267,existing,matched,Q10788267,qlever-label+current-province+batched-wbgetentities
 w-29482-2004-06-30,29482,Xã Kim Sơn,Xã,849,2004-06-30,2025-06-30,Q10779967,existing,verified,Q10779967,predecessor exact-folded-name+terminal-district+ward-class+batched-wbgetentities
-w-29489-2008-08-16,29489,Xã Hàm Tân,Xã,849,2008-08-16,2025-06-30,Q32571823,existing,verified,Q32571823,predecessor exact-geonames-gso-code+district-code+name+tier+coordinates
+w-29489-2008-08-16,29489,Xã Hàm Tân,Xã,849,2008-08-16,2025-06-30,Q32571823,existing,verified,Q32571823,predecessor broad exact-vi-name+terminal-district+ward-class+batched-wbgetentities
 w-29489-2025-07-01,29489,Xã Hàm Giang,Xã,86,2025-07-01,,Q86008145,existing,matched,Q32271164|Q86008145,qlever-label+current-province+batched-wbgetentities
 w-29491-2025-07-01,29491,Xã Đại An,Xã,86,2025-07-01,,Q10841070,existing,matched,Q4488863|Q10841068|Q10841070|Q10841071|Q10841072,qlever-label+current-province+batched-wbgetentities
 w-29497-2025-07-01,29497,Xã Đôn Châu,Xã,86,2025-07-01,,Q10840682,existing,matched,Q10840682,qlever-label+current-province+batched-wbgetentities

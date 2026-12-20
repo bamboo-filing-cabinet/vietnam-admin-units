@@ -7,7 +7,7 @@
   },
   "input_fingerprints": {
     "data/ward-history.json": "c5d42635f1994be730cd6ebadaba3f0b1b7beb26cf4609114c8a7d7d96e80ba6",
-    "mappings/wards-qid.csv": "46409d6a021256b9c5e8ddb639505d3c7eadaf532f0c9c3ad603ddcd6c368e91"
+    "mappings/wards-qid.csv": "c2ccfd06b356efb3f4efca4da4331b6b5f5cf20264f744845d48de2e5a7789b4"
   },
   "audit": {
     "entities": 14544,
